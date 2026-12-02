@@ -1,0 +1,38 @@
+NOME: Juan Cabezas
+NMEC: 137780
+3. @Jfer200732 ➜ /workspaces/LABINFO-04-26-27 (main) $ ls
+README.md
+Primeira Tarefa
+git add .
+git commit -m " Tarefa 1: adiciona o ficheiro de identificação"
+git push
+Segunda Tarefa
+mkdir  js
+mkdir css
+cd js
+touch script.js
+echo "//ficheiro de script" > script.js
+cd -
+cd css
+touch style.css
+cd -
+history > cmdsTarefa2.txt.
+git add  .
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git push
+Terceira Tarefa
+cd ~
+git clone https://github.com/Jfer200732/LABINFO-04-26-27.git
+cd LABINFO-04-26-27
+code .
+git add .
+git commit -m "3ª tarefa concluída"
+git push
+Quarta Tarefa
+git add index.html
+git commit -m "4ª tarefa"
+git push
+Quinta tarefa
+git add .
+git commit -m "5ª tarefa cumprida"
+git push
